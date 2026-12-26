@@ -48,7 +48,7 @@ them. Shell code imports the bare specifier `@shell/tauri-api`, which Vite resol
 |------------|-----------|---------|
 | Git | All targets | https://git-scm.com or `winget install Git.Git` |
 | Node.js >= 20 | All targets | https://nodejs.org or `winget install OpenJS.NodeJS.LTS` |
-| Rust toolchain >= 1.77.2 | Tauri desktop | https://rustup.rs (keep the MSVC toolchain as the default host triple) |
+| Rust toolchain >= 1.94 | Tauri desktop | https://rustup.rs (keep the MSVC toolchain as the default host triple) |
 | Microsoft C++ Build Tools | Tauri desktop | Visual Studio Installer, "Desktop development with C++" workload |
 | WebView2 runtime | Tauri desktop | Pre-installed on Windows 10 version 1803 and later |
 | VBSCRIPT optional feature | Tauri MSI bundle | Settings > Apps > Optional features > More Windows features |
@@ -72,7 +72,7 @@ apply to the Linux system doing the build: the machine itself, or the WSL distro
 | WSL (only when building from Windows) | `wsl --install` from PowerShell or Command Prompt |
 | Git | `sudo apt install git` |
 | Node.js >= 20 | Via nvm, nodesource, or distro package (when building via WSL, it must be a Node installed inside the distro, not the Windows node via /mnt/) |
-| Rust toolchain >= 1.77.2 | `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \| sh` |
+| Rust toolchain >= 1.94 | `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \| sh` |
 | Tauri v2 system deps | `sudo apt install libwebkit2gtk-4.1-dev build-essential curl wget file libxdo-dev libssl-dev libayatana-appindicator3-dev librsvg2-dev patchelf` |
 
 Tauri v2 needs glib >= 2.70, webkit2gtk-4.1 and libsoup-3.0, so it requires Ubuntu 22.04+ or
@@ -98,7 +98,7 @@ If you are behind a TLS-intercepting proxy, set `NODE_EXTRA_CA_CERTS` and `CARGO
 | Xcode Command Line Tools | `xcode-select --install` (full Xcode also works) |
 | Git | Included with the Command Line Tools, or `brew install git` |
 | Node.js >= 20 | https://nodejs.org or `brew install node` |
-| Rust toolchain >= 1.77.2 | `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \| sh` |
+| Rust toolchain >= 1.94 | `curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs \| sh` |
 
 ## Quick Start
 
