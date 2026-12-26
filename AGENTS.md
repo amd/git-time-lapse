@@ -123,7 +123,7 @@ visual-studio/               Visual Studio 2022/2026 extension shell
 - **TypeScript** (installed per-target via npm)
 
 ### Tauri desktop (Windows + Linux + macOS)
-- **Rust** toolchain (rustup + cargo), >= 1.77.2 (`rust-version` in both `Cargo.toml` files)
+- **Rust** toolchain (rustup + cargo): >= 1.94 for the v2 shell, >= 1.77.2 for the v1 shell (`rust-version` in each `Cargo.toml`). Update the v2 lock file with `CARGO_RESOLVER_INCOMPATIBLE_RUST_VERSIONS=fallback cargo update ...` so it only picks crates that support that version; a plain update can pull in crates needing a newer Rust.
 - **Windows**: Microsoft C++ Build Tools with the "Desktop development with C++" workload, the MSVC Rust toolchain as the default host triple, and the WebView2 runtime (pre-installed on Windows 10 version 1803 and later). Building the MSI bundle also needs the VBSCRIPT optional feature enabled.
 - **macOS (v2 shell only)**: Xcode Command Line Tools (`xcode-select --install`); full Xcode also works. The webview is the system WKWebView. Builds are native to the host architecture (arm64 or x64) and are not code-signed or notarized, so Gatekeeper blocks a downloaded copy until the user allows it.
 - **Linux builds** run either on a Linux machine or from Windows via WSL; the package lists below apply to the Linux system doing the build (the WSL distro, in the WSL case).
