@@ -1029,7 +1029,7 @@ dependencies = [
 
 [[package]]
 name = "git-time-lapse"
-version = "1.1.4"
+version = "1.1.5"
 dependencies = [
  "serde",
  "serde_json",
